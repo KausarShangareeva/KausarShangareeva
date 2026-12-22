@@ -37,7 +37,7 @@ Weekly study planner with PDF export.<br /><br />
 <a href="https://kymlinge-station.netlify.app/"><img src="images/kymlinge.webp" alt="Gameplay from Kymlinge Station" /></a>
 <h3>Kymlinge Station 🏆</h3>
 First-person horror game in the Stockholm metro. 1st place, built by a team of three in 24 hours.<br /><br />
-<a href="https://kymlinge-station.netlify.app/">Play it</a> · <a href="https://github.com/KausarShangareeva/Kymlinge-station-hakathon">View code</a>
+<a href="https://kymlinge-station.netlify.app/">Play it</a> · <a href="https://github.com/KausarShangareeva/hackathon-kymlinge-station">View code</a>
 </td>
 </tr>
 <tr>
@@ -45,7 +45,7 @@ First-person horror game in the Stockholm metro. 1st place, built by a team of t
 <a href="https://next-card-eta.vercel.app/"><img src="images/nextcard.webp" alt="NextCard start page" /></a>
 <h3>NextCard</h3>
 Compliance training made for each job role. A 48-hour hackathon project, where I built the frontend.<br /><br />
-<a href="https://next-card-eta.vercel.app/">View website</a> · <a href="https://github.com/KausarShangareeva/NextCard">View code</a>
+<a href="https://next-card-eta.vercel.app/">View website</a> · <a href="https://github.com/KausarShangareeva/hackathon-nextcard">View code</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://spenthours.lovable.app/"><img src="images/spenthours.webp" alt="SpentHours start page" /></a>
