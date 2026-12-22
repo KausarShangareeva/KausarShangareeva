@@ -6,9 +6,9 @@
 
 📍 Stockholm, Sweden
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=netlify&logoColor=white)](https://kausarshangareeva-portfolio.netlify.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/kausar-s-312a8b27a/)
-[![Email](https://img.shields.io/badge/Email-D6336C?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kausyarsh@gmail.com)
+[![Portfolio](images/badges/portfolio.svg)](https://kausarshangareeva-portfolio.netlify.app/)
+[![LinkedIn](images/badges/linkedin.svg)](https://www.linkedin.com/in/kausar-s-312a8b27a/)
+[![Email](images/badges/email.svg)](mailto:kausyarsh@gmail.com)
 
 </div>
 
@@ -62,24 +62,24 @@ See what your screen time could have been: books, workouts or flights.<br /><br 
 
 **Frontend**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square)
+![JavaScript](images/badges/javascript.svg)
+![TypeScript](images/badges/typescript.svg)
+![React](images/badges/react.svg)
+![HTML5](images/badges/html5.svg)
+![CSS](images/badges/css.svg)
 
 **Backend**
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-111111?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Node.js](images/badges/nodejs.svg)
+![Express](images/badges/express.svg)
+![MongoDB](images/badges/mongodb.svg)
 
 **Design**
 
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square)
-![Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=flat-square)
-![Accessibility](https://img.shields.io/badge/Web%20accessibility-5A3FC0?style=flat-square)
+![Figma](images/badges/figma.svg)
+![Photoshop](images/badges/photoshop.svg)
+![Illustrator](images/badges/illustrator.svg)
+![Web accessibility](images/badges/accessibility.svg)
 
 ---
 
